@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            display: grid;
+            grid-template-areas: 'img1 img2 img3'
+                                 'img1 img4 img3'
+                                 'img1 img4 img6'
+                                 'img5 img8 img9'
+                                ' img7 img8 img9'
+                                 'img7 img8 img9';
+          height: 100vh;
+          width:100vh;
+           place-content: center;
+            margin-left: 300px;
+            gap:10px;
+        }
+      
+        .img1{
+            grid-area: img1;
+           
+
+        }
+        .img2{
+            grid-area: img2;
+           
+        }
+        .img3{
+            grid-area: img3;
+           
+        }
+        .img4{
+            grid-area: img4;
+           
+        }
+        .img5{
+            grid-area: img5;
+           
+        }
+        .img6{
+            grid-area: img6;
+           
+        }
+        .img7{
+            grid-area: img7;
+           
+        }
+        .img8{
+            grid-area: img8;
+           
+        }
+        .img9{
+            grid-area: img9;
+           
+        }
+        .parent img{
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+       <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg" alt="" class="img1">
+       <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Standing_white_tiger.jpg" alt="" class="img2">
+       <img src="https://www.bandhavgarh.net/wp-content/uploads/2022/07/10-facts-about-Bengal-Tigers-you-might-not-know.jpg.webp" alt="" class="img3">
+       <img src="https://i.natgeofe.com/k/07176791-9577-4e31-b101-b10ca7ca9a3c/Stripes_Tiger-Terrific_KIDS_0722_2x1.jpg" alt="" class="img4">
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJHqGVrWk1PSSlKoRicJeJyjrVOOzw6KkoJw&s" alt="" class="img5">
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ccY3EktKHl3d3Qy2Fn6usKCXEb3DW-xU3w&s" alt="" class="img6">
+       <img src="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/qmTrmidGxtYqoT4zjoxPcV.jpg" alt="" class="img7">
+       <img src="https://assets.cntraveller.in/photos/60ba25488c5b530e12127cab/16:9/w_1024%2Cc_limit/white-tiger-lead-1366x768.jpg" alt="" class="img8">
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFfJpzAMBreLrOAXqNplUxCwPZf6JeE6mIFg&s" alt="" class="img9">
+    </div>
+    
+</body>
+</html>
